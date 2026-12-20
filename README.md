@@ -1,1 +1,0 @@
-# wierszykiomichalku.github.io
